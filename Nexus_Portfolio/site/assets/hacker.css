@@ -1,0 +1,278 @@
+/* HACKER PREMIUM THEME */
+:root{
+  --hk-bg:#0b1325;
+  --hk-bg2:#111b30;
+  --hk-panel:rgba(20,31,53,.84);
+  --hk-panel2:rgba(28,41,65,.94);
+  --hk-ink:#f2f5fb;
+  --hk-muted:#b5c3da;
+  --hk-line:rgba(185,205,240,.16);
+  --hk-accent:#ff889a;
+  --hk-accent2:#bcd0f2;
+  --hk-accent3:#f3bdc6;
+  --hk-shadow:0 18px 50px rgba(0,0,0,.45),0 0 0 1px rgba(255,136,154,.08),0 0 28px rgba(189,211,247,.08);
+}
+:root[data-theme=light]{
+  --hk-bg:#f2f5fa;
+  --hk-bg2:#e7edf7;
+  --hk-panel:rgba(255,255,255,.88);
+  --hk-panel2:rgba(234,240,249,.96);
+  --hk-ink:#172842;
+  --hk-muted:#42536e;
+  --hk-line:rgba(36,71,120,.16);
+  --hk-accent:#a51c3b;
+  --hk-accent2:#244778;
+  --hk-accent3:#8b2440;
+  --hk-shadow:0 20px 40px rgba(20,38,64,.08),0 0 0 1px rgba(165,28,59,.08),0 0 20px rgba(36,71,120,.06);
+}
+html[data-theme] body.immersive{
+  --im-bg:var(--hk-bg)!important;
+  --im-panel:var(--hk-panel)!important;
+  --im-panel2:var(--hk-panel2)!important;
+  --im-ink:var(--hk-ink)!important;
+  --im-muted:var(--hk-muted)!important;
+  --im-accent:var(--hk-accent)!important;
+  --im-line:var(--hk-line)!important;
+  background:
+    radial-gradient(circle at 14% 0%, color-mix(in srgb,var(--hk-accent) 10%,transparent), transparent 30%),
+    radial-gradient(circle at 87% 17%, color-mix(in srgb,var(--hk-accent2) 12%,transparent), transparent 28%),
+    linear-gradient(180deg, color-mix(in srgb,var(--hk-bg2) 65%,transparent), transparent 40%),
+    linear-gradient(135deg, var(--hk-bg), var(--hk-bg2))!important;
+  color:var(--hk-ink)!important;
+}
+body.immersive{
+  font-family: Inter, "Segoe UI", system-ui, sans-serif!important;
+}
+body.immersive h1,body.immersive h2,body.immersive h3,body.immersive .logo,body.immersive .brandname{
+  letter-spacing:-.03em!important;
+}
+body.immersive .m,body.immersive .brandname small,body.immersive .nx-status,body.immersive .im-kicker,body.immersive .corp-overline,body.immersive .corp-lens-label,body.immersive .ed-kicker,body.immersive .nx-tags,body.immersive .nx-chart-axis,body.immersive .nx-telemetry-top,body.immersive .nx-herofoot,body.immersive .v4-eyebrow,body.immersive .tb,body.immersive code,body.immersive pre{
+  font-family:"JetBrains Mono","SFMono-Regular",Consolas,monospace!important;
+}
+body.immersive #bg{display:block!important;opacity:.42;z-index:0!important;mix-blend-mode:screen}
+body.immersive #scan{display:block!important;opacity:.18;mix-blend-mode:soft-light;background:repeating-linear-gradient(to bottom,rgba(255,255,255,.018) 0,rgba(255,255,255,.018) 1px,transparent 1px,transparent 4px)!important}
+body.immersive #cg{display:block!important;left:auto!important;right:-110px!important;top:115px!important;width:420px!important;height:420px!important;margin:0!important;background:radial-gradient(circle, color-mix(in srgb,var(--hk-accent) 16%,transparent), transparent 68%)!important;filter:blur(8px);opacity:.9}
+body.immersive::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:linear-gradient(90deg,transparent 0%,rgba(255,136,154,.025) 48%,transparent 49%,transparent 100%);
+  background-size:120px 100%;opacity:.22;
+}
+body.immersive header{background:color-mix(in srgb,var(--hk-bg) 88%,transparent)!important;border-bottom:1px solid var(--hk-line)!important;box-shadow:0 12px 40px rgba(0,0,0,.18)!important}
+body.immersive header .logo,body.immersive header .brandname{color:var(--hk-ink)!important}
+body.immersive header nav a.on:after{background:linear-gradient(90deg,var(--hk-accent),var(--hk-accent2))!important;box-shadow:0 0 14px color-mix(in srgb,var(--hk-accent2) 45%,transparent)}
+body.immersive header nav a:hover,body.immersive header nav a.on{color:var(--hk-accent)!important;text-shadow:0 0 10px color-mix(in srgb,var(--hk-accent) 20%,transparent)}
+body.immersive .tb,body.immersive .btn,body.immersive button,body.immersive input,body.immersive select,body.immersive textarea{
+  border-color:var(--hk-line)!important;
+}
+body.immersive .tb,body.immersive .btn,body.immersive .nx-button,body.immersive .ed-ghost,body.immersive .im-secondary,body.immersive .im-primary,body.immersive .ed-cta{
+  box-shadow:0 0 0 1px rgba(255,136,154,.06),0 10px 30px rgba(0,0,0,.18);
+}
+body.immersive .tb:hover,body.immersive .btn:hover,body.immersive .nx-button:hover,body.immersive .ed-ghost:hover,body.immersive .im-secondary:hover,body.immersive .im-primary:hover,body.immersive .ed-cta:hover{
+  border-color:color-mix(in srgb,var(--hk-accent) 70%,white)!important;
+  box-shadow:0 0 0 1px rgba(255,136,154,.16),0 0 0 4px rgba(255,136,154,.05),0 16px 38px rgba(0,0,0,.24),0 0 20px rgba(189,211,247,.08);
+}
+body.immersive .nx-primary,body.immersive .im-primary,body.immersive .ed-cta,body.immersive .btn.f{
+  background:linear-gradient(135deg,var(--hk-accent),var(--hk-accent2))!important;
+  color:#0d172a!important;
+  border-color:transparent!important;
+}
+body.immersive .nx-secondary,body.immersive .im-secondary,body.immersive .ed-ghost,body.immersive .tb{
+  background:color-mix(in srgb,var(--hk-panel2) 90%,transparent)!important;
+  color:var(--hk-ink)!important;
+}
+body.immersive .nx-visual,body.immersive .nx-inspector,body.immersive .ed-card,body.immersive .corp-section,body.immersive .ed-table-wrap,body.immersive .px,body.immersive .im-terminal,body.immersive .im-case-banner,body.immersive .iw,body.immersive .v4-menu-panel,body.immersive .v4-search,body.immersive .corp-lens-content,body.immersive .job,body.immersive .st,body.immersive .kpi,body.immersive .tblw,body.immersive .f,body.immersive .q,body.immersive .hero-card,body.immersive .note,body.immersive .stack-card,body.immersive .arch-card,body.immersive .sys-card,body.immersive .resume-card,body.immersive .faq-card{
+  background:linear-gradient(180deg,color-mix(in srgb,var(--hk-panel2) 96%,transparent),color-mix(in srgb,var(--hk-panel) 96%,transparent))!important;
+  border:1px solid var(--hk-line)!important;
+  box-shadow:var(--hk-shadow)!important;
+}
+body.immersive .nx-console,body.immersive .im-terminal,body.immersive .im-terminal-head,body.immersive .nx-console>div{
+  background:#0b1427!important;
+}
+body.immersive .nx-console,body.immersive .im-terminal,body.immersive .nx-console pre,body.immersive .im-terminal pre{
+  color:#d6e4fb!important;
+}
+body.immersive .nx-console>div span:first-child,body.immersive .im-terminal-head span:last-child{color:var(--hk-accent)!important}
+body.immersive .nx-workflow span.done,body.immersive .im-pipeline span.ok{background:color-mix(in srgb,var(--hk-accent) 12%,var(--hk-panel))!important;border-color:color-mix(in srgb,var(--hk-accent) 50%,transparent)!important;color:var(--hk-accent)!important}
+body.immersive .nx-workflow span.running,body.immersive .im-pipeline span.run{background:linear-gradient(135deg,var(--hk-accent),var(--hk-accent2))!important;color:#0d172a!important}
+body.immersive .nx-domain[aria-pressed=true]{box-shadow:inset 3px 0 var(--hk-accent),0 0 0 1px rgba(255,136,154,.1),0 0 25px rgba(255,136,154,.06)!important}
+body.immersive .nx-domain img{background:#f6f8fc!important;box-shadow:0 0 0 1px rgba(255,136,154,.08)}
+body.immersive .nx-telemetry,body.immersive .ed-table,body.immersive table,body.immersive .nx-reference,body.immersive .corp-source{border-color:var(--hk-line)!important}
+body.immersive .ed-table th,body.immersive .ed-table td,body.immersive table th,body.immersive table td{border-color:var(--hk-line)!important}
+body.immersive .ed-table th,body.immersive table th{background:color-mix(in srgb,var(--hk-accent) 8%,var(--hk-panel2))!important}
+body.immersive .ed-footnote,body.immersive .corp-source,body.immersive .nx-reference,body.immersive .im-terminal-foot span,body.immersive .v4-meta,body.immersive .v4-menu-head p,body.immersive .idx-col a,body.immersive .corp-lens-content p,body.immersive .ed-card p{color:var(--hk-muted)!important}
+body.immersive a,body.immersive .im-textlink,body.immersive .nx-lab-actions>a,body.immersive .ed-project-link,body.immersive .v4-download,body.immersive .seo-footer-links a{color:var(--hk-accent2)!important}
+body.immersive a:hover{color:var(--hk-accent)!important}
+body.immersive .im-hero h1,body.immersive .nx-intro h1,body.immersive .nx-sectionhead h2,body.immersive .corp-closing h2,body.immersive .im-chapter-head h2{
+  text-shadow:0 0 18px rgba(255,136,154,.08);
+}
+body.immersive .nx-deck em,body.immersive .nx-sectionhead h2 em,body.immersive .im-chapter-head h2 em{color:var(--hk-accent)!important}
+body.immersive footer{background:color-mix(in srgb,var(--hk-bg) 90%,transparent)!important;border-top:1px solid var(--hk-line)!important}
+body.immersive .skip-link:focus{background:var(--hk-accent)!important;color:#0d172a!important}
+@media(max-width:760px){body.immersive #bg{opacity:.26}body.immersive #cg{right:-160px!important;top:92px!important;width:300px!important;height:300px!important}}
+@media(prefers-reduced-motion:reduce){body.immersive #bg{opacity:.16!important}}
+
+/* Corrections: explicit viewport canvas, theme-aware accents, readable CTA text. */
+:root{--im-bg:var(--hk-bg);--im-panel:var(--hk-panel);--im-panel2:var(--hk-panel2);--im-ink:var(--hk-ink);--im-muted:var(--hk-muted);--im-accent:var(--hk-accent);--im-line:var(--hk-line);--nx-secondary:var(--hk-accent2);--nx-glow:#222c48;--nx-grid:#394c70;--bg:var(--hk-bg);--ink:var(--hk-ink);--mut:var(--hk-muted);--line:var(--hk-line);--c1:var(--hk-accent);--c2:var(--hk-accent2)}
+:root[data-theme=light]{--im-bg:var(--hk-bg);--im-panel:var(--hk-panel);--im-panel2:var(--hk-panel2);--im-ink:var(--hk-ink);--im-muted:var(--hk-muted);--im-accent:var(--hk-accent);--im-line:var(--hk-line);--nx-secondary:var(--hk-accent2);--nx-glow:#e5eaf5;--nx-grid:#b4c3dd}
+html[data-theme] body.immersive #bg{width:100%;height:100%;position:fixed;inset:0;opacity:.50;mix-blend-mode:normal;pointer-events:none}
+html[data-theme=light] body.immersive #bg{opacity:.20}
+html[data-theme] body.immersive .nx-hero{background:radial-gradient(ellipse at 78% 42%,color-mix(in srgb,var(--nx-glow) 76%,transparent),transparent 66%)}
+html[data-theme] body.immersive #main-content .nx-actions a.nx-primary,html[data-theme] body.immersive #main-content .nx-actions a.nx-primary span,html[data-theme] body.immersive #main-content .nx-lab-actions button.nx-primary,html[data-theme] body.immersive main a.im-primary,html[data-theme] body.immersive main a.ed-cta{background:linear-gradient(135deg,#ff889a,#bcd0f2)!important;color:#101a2e!important}
+html[data-theme=light] body.immersive #main-content .nx-actions a.nx-primary,html[data-theme=light] body.immersive #main-content .nx-actions a.nx-primary span,html[data-theme=light] body.immersive #main-content .nx-lab-actions button.nx-primary,html[data-theme=light] body.immersive main a.im-primary,html[data-theme=light] body.immersive main a.ed-cta{background:linear-gradient(135deg,#a51c3b,#244778)!important;color:#fff!important}
+body.immersive .nx-actions a.nx-primary span{background:none!important}
+body.immersive .hk-motion{border:1px solid var(--hk-line);background:var(--hk-panel2);color:var(--hk-ink);border-radius:8px;padding:8px 12px;font:600 12px/1.5 var(--im-mono);cursor:pointer;min-height:36px}
+body.immersive .hk-motion:disabled{cursor:default;opacity:.8}
+body.immersive .nx-console>div span:first-child,body.immersive .im-terminal-head span:last-child{color:#ffadb9!important}
+html[data-nx-paused=true] .im-marquee-track{animation-play-state:paused!important}
+@media(max-width:760px){html[data-theme] body.immersive #bg{opacity:.32}html[data-theme=light] body.immersive #bg{opacity:.15}}
+@media(prefers-reduced-motion:reduce){html[data-theme] body.immersive #bg{opacity:.18}}
+@media print{body.immersive #bg,body.immersive #cg,body.immersive #scan,body.immersive .hk-motion{display:none!important}}
+/* Keep the CTA arrow transparent and terminal text legible in both palettes. */
+html[data-theme] body.immersive #main-content .nx-actions a.nx-primary span{background:none!important}
+body.immersive .im-terminal-foot span{color:#d6e4fb!important}
+
+/* Premium colour grading — colour, contrast and surface treatment only. */
+:root[data-theme=dark]{
+  --hk-bg:#0b1325; --hk-bg2:#111b30;
+  --hk-panel:#141f35; --hk-panel2:#1c2941;
+  --hk-ink:#f4f6fb; --hk-muted:#b9c7dd;
+  --hk-line:#647895; --hk-accent:#ff889a; --hk-accent2:#bdd3f7; --hk-accent3:#f3bdc6;
+  --hk-shadow:0 18px 50px rgba(0,0,0,.32),0 0 0 1px rgba(160,182,220,.05);
+  --nx-glow:#24304b; --nx-grid:#405675;
+  --hk-action:#c52b49; --hk-action-ink:#ffffff;
+  --hk-terminal:#0a1223; --hk-terminal-ink:#dae5f9;
+}
+:root[data-theme=light]{
+  --hk-bg:#f3f6fb; --hk-bg2:#e8edf6;
+  --hk-panel:#ffffff; --hk-panel2:#eaf0f9;
+  --hk-ink:#142640; --hk-muted:#425570;
+  --hk-line:#8293ac; --hk-accent:#a51c3b; --hk-accent2:#244778; --hk-accent3:#8b2440;
+  --hk-shadow:0 18px 40px rgba(20,38,64,.09),0 0 0 1px rgba(20,38,64,.03);
+  --nx-glow:#e1e8f4; --nx-grid:#a8b9d3;
+  --hk-action:#a51c3b; --hk-action-ink:#ffffff;
+  --hk-terminal:#111d32; --hk-terminal-ink:#e0eafb;
+}
+html[data-theme] body.immersive{
+  --v3-bg:var(--hk-bg); --v3-surface:var(--hk-panel); --v3-card:var(--hk-panel);
+  --v3-ink:var(--hk-ink); --v3-muted:var(--hk-muted); --v3-border:var(--hk-line);
+  --v3-link:var(--hk-accent2); --v3-field:var(--hk-panel); --v3-focus:var(--hk-accent);
+  --panel:var(--hk-panel); --panel-solid:var(--hk-panel); --ink:var(--hk-ink); --mut:var(--hk-muted);
+  --corp-accent:var(--hk-accent); --corp-soft:var(--hk-panel2); --corp-border:var(--hk-line);
+  background:radial-gradient(ellipse at 87% 17%,color-mix(in srgb,var(--hk-accent) 4%,transparent),transparent 38%),linear-gradient(135deg,var(--hk-bg),var(--hk-bg2))!important;
+}
+html[data-theme] body.immersive .cs-view{
+  --cs-bg:var(--hk-panel);--cs-text:var(--hk-ink);--cs-muted:var(--hk-muted);--cs-accent:var(--hk-accent);--cs-border:var(--hk-line);--cs-soft:var(--hk-panel2);--cs-arrow:var(--hk-accent2);
+}
+html[data-theme] body.immersive #cg{opacity:.22;background:radial-gradient(circle,color-mix(in srgb,var(--hk-accent) 9%,transparent),transparent 68%)!important}
+html[data-theme] body.immersive #scan{opacity:.08}
+html[data-theme=dark] body.immersive #bg{opacity:.32}
+html[data-theme=light] body.immersive #bg{opacity:.15}
+html[data-theme] body.immersive .nx-hero{background:radial-gradient(ellipse at 78% 42%,color-mix(in srgb,var(--nx-glow) 55%,transparent),transparent 66%)}
+html[data-theme] body.immersive header{background:color-mix(in srgb,var(--hk-bg) 97%,transparent)!important;box-shadow:0 10px 28px #0001!important}
+html[data-theme] body.immersive .nx-visual{background:var(--hk-panel)!important}
+html[data-theme] body.immersive .nx-scene{background-color:var(--hk-bg)!important}
+html[data-theme] body.immersive .nx-intro h1,html[data-theme] body.immersive .nx-sectionhead h2,html[data-theme] body.immersive .im-chapter-head h2{text-shadow:none}
+html[data-theme] body.immersive :is(.nx-console,.im-terminal,.im-terminal-head,.nx-console>div){background:var(--hk-terminal)!important;color:var(--hk-terminal-ink)!important}
+html[data-theme] body.immersive :is(.nx-console pre,.im-terminal pre,.im-terminal-foot span,.nx-console>div span,.im-terminal-head span){color:var(--hk-terminal-ink)!important}
+html[data-theme] body.immersive .nx-console>div span:first-child,html[data-theme] body.immersive .im-terminal-head span:last-child{color:#ffadb9!important}
+html[data-theme] body.immersive :is(.btn.f,.ed-cta,.im-primary),html[data-theme] body.immersive #main-content .nx-actions a.nx-primary,html[data-theme] body.immersive #main-content .nx-lab-actions button.nx-primary,html[data-theme] body.immersive main a.im-primary,html[data-theme] body.immersive main a.ed-cta{background:var(--hk-action)!important;color:var(--hk-action-ink)!important;border-color:var(--hk-action)!important}
+html[data-theme] body.immersive #main-content .nx-actions a.nx-primary span{background:transparent!important;color:var(--hk-action-ink)!important}
+html[data-theme] body.immersive :is(.nx-workflow span.running,.im-pipeline span.run){background:var(--hk-action)!important;color:var(--hk-action-ink)!important}
+html[data-theme] body.immersive :is(.nx-secondary,.im-secondary,.ed-ghost,.tb,.hk-motion){background:var(--hk-panel2)!important;color:var(--hk-ink)!important;border-color:var(--hk-line)!important}
+html[data-theme] body.immersive :is(input,select,textarea)::placeholder{color:var(--hk-muted)!important;opacity:1}
+html[data-theme] body.immersive :is(.nx-domain,.faq-item,.cs-panel,.cs-card,.cs-steps li){background-color:var(--hk-panel)!important;border-color:var(--hk-line)!important}
+html[data-theme] body.immersive :is(.nx-domain[aria-pressed=true],.faq-item[open]){border-color:var(--hk-accent)!important}
+html[data-theme] body.immersive .cs-view .cs-detail-hero{background:linear-gradient(130deg,#15233e,#263a58)!important;border-color:#7288a9!important;--cs-text:#f4f6fb;--cs-muted:#c9d8ef;--cs-accent:#ffadb9;--cs-soft:#293e5c;--cs-border:#7288a9}
+html[data-theme] body.immersive .cs-view .cs-detail-hero :is(.cs-reported,.cs-hero-stats>div){background:#203452!important;border-color:#7288a9!important}
+html[data-theme] body.immersive .cs-view .cs-detail-hero a.cs-download{background:#f7ced5!important;color:#56152b!important}
+html[data-theme] body.immersive .skip-link:focus{background:var(--hk-action)!important;color:var(--hk-action-ink)!important}
+@media(max-width:760px){html[data-theme=dark] body.immersive #bg{opacity:.26}html[data-theme=light] body.immersive #bg{opacity:.12}}
+@media(prefers-reduced-motion:reduce){html[data-theme=dark] body.immersive #bg{opacity:.20}html[data-theme=light] body.immersive #bg{opacity:.10}}
+@media print{html[data-theme] body.immersive .cs-view .cs-detail-hero{background:#fff!important;color:#111!important;--cs-text:#111;--cs-muted:#333;--cs-accent:#111}html[data-theme] body.immersive .cs-view .cs-detail-hero :is(.cs-reported,.cs-hero-stats>div){background:#fff!important}html[data-theme] body.immersive .cs-view .cs-detail-hero :is(h1,h2,h3,strong,p,span,.cs-kicker){color:#111!important}}
+
+/* Navy & crimson: colour-only refinement. Red denotes emphasis; semantic success colours and original logos stay intact. */
+html[data-theme=dark] body.immersive #bg{opacity:.29}
+html[data-theme=light] body.immersive #bg{opacity:.18}
+html[data-theme] body.immersive .nx-console>div span:first-child,html[data-theme] body.immersive .im-terminal-head span:last-child{color:#ffadb9!important}
+html[data-theme] body.immersive .nx-console>div{border-color:#445873!important}
+html[data-theme] body.immersive .im-terminal-foot{background:#172640!important;color:#dae5f9!important}
+html[data-theme] body.immersive .im-terminal-foot button{background:#b92343!important;color:#fff!important;border-color:#ed879b!important}
+html[data-theme] body.immersive .im-terminal-head,html[data-theme] body.immersive .im-terminal-foot span{color:#dae5f9!important}
+html[data-theme] body.immersive :is(.nx-actions .nx-primary,.nx-lab-actions .nx-primary,.im-primary,.ed-cta,.btn.f){border-color:var(--hk-accent)!important}
+html[data-theme=dark] body.immersive .im-pipeline span{color:#c5d3e9}
+html[data-theme=light] body.immersive .im-pipeline span{color:#c5d3e9}
+html[data-theme] body.immersive .im-pipeline span.active{background:#3f2940;color:#fff;border-color:#ff889a}
+html[data-theme] body.immersive .im-pipeline span.done{background:#203d38;color:#bdeed3;border-color:#7eb49e}
+html[data-theme] body.immersive :is(.nx-workflow span.done,.im-pipeline span.ok){color:var(--hk-ink)!important;border-color:var(--hk-line)!important;background:var(--hk-panel2)!important}
+html[data-theme] body.immersive :is(.nx-workflow span.running,.im-pipeline span.run){color:#fff!important;background:#b92343!important}
+html[data-theme] body.immersive .nx-domain[aria-pressed=true]{border-color:var(--hk-accent)!important}
+html[data-theme] body.immersive :focus-visible{outline-color:var(--hk-accent)!important}
+@media(max-width:760px){html[data-theme=dark] body.immersive #bg{opacity:.23}html[data-theme=light] body.immersive #bg{opacity:.13}}
+@media(prefers-reduced-motion:reduce){html[data-theme=dark] body.immersive #bg{opacity:.16}html[data-theme=light] body.immersive #bg{opacity:.10}}
+
+
+/* Unified Navy & Crimson: final shared palette, including legacy component surfaces. */
+:root[data-theme=dark]{--nr-active-bg:#43253d;--nr-active-ink:#ffd2dc;--nr-active-border:#ff889a;--nr-before:#9cb5db;--nr-after:#ff889a;--nr-track:#344967;--nr-good-bg:#203d38;--nr-good:#bdeed3;--nr-warn-bg:#493b24;--nr-warn:#ffe0a2}
+:root[data-theme=light]{--nr-active-bg:#f9e4e9;--nr-active-ink:#851a34;--nr-active-border:#a51c3b;--nr-before:#526e97;--nr-after:#a51c3b;--nr-track:#d5deed;--nr-good-bg:#e0f2e6;--nr-good:#145b37;--nr-warn-bg:#fff0cc;--nr-warn:#714900}
+html[data-theme]{background:var(--hk-bg)!important;--corp-page:var(--hk-bg);--v3-bg:var(--hk-bg);--v4-gold:var(--hk-accent);--v4-nav:var(--hk-ink);--v4-sub:var(--hk-muted);--v4-surface:var(--hk-panel);--v4-hover:var(--hk-panel2)}
+html[data-theme] body.immersive{
+ --bg:var(--hk-bg);--line:var(--hk-line);--muted:var(--hk-muted);--c1:var(--hk-accent);--c2:var(--hk-accent2);--glow:0 0 18px #c52b491c;
+ --v4-gold:var(--hk-accent);--v4-nav:var(--hk-ink);--v4-sub:var(--hk-muted);--v4-surface:var(--hk-panel);--v4-hover:var(--hk-panel2);
+ --v5-soft:var(--hk-panel2);--v5-button:var(--hk-action);--v5-on-button:#fff;--v5-track:var(--nr-track);--v5-before:var(--nr-before);--v5-after:var(--nr-after);--v5-good-bg:var(--nr-good-bg);--v5-good:var(--nr-good);--v5-warn-bg:var(--nr-warn-bg);--v5-warn:var(--nr-warn);
+ --corp-page:var(--hk-bg);--corp-hero:#15233e;--corp-gold:var(--hk-accent);--nx-secondary:var(--hk-accent2);
+}
+html[data-theme] body.immersive #idx-modal{background:color-mix(in srgb,var(--hk-bg) 96%,transparent)!important;color:var(--hk-ink)!important}
+html[data-theme] body.immersive #idx-modal :is(.v4-menu-panel,.v4-search){background:var(--hk-panel)!important;color:var(--hk-ink)!important;border-color:var(--hk-line)!important}
+html[data-theme] body.immersive #idx-modal :is(h2,h3,.idx-lnk span,.v4-menu-head h2){color:var(--hk-ink)!important}
+html[data-theme] body.immersive #idx-modal .idx-lnk[aria-current=page]{background:var(--nr-active-bg)!important;border-color:var(--nr-active-border)!important;color:var(--nr-active-ink)!important}
+html[data-theme] body.immersive #idx-modal .idx-lnk[aria-current=page] :is(span,svg){color:var(--nr-active-ink)!important}
+html[data-theme] body.immersive #idx-modal .v4-download{background:var(--hk-action)!important;color:#fff!important}
+html[data-theme] body.immersive :is(input,select,textarea){color:var(--hk-ink)!important;background:var(--hk-panel)!important;border-color:var(--hk-line)!important;accent-color:var(--hk-action)}
+html[data-theme] body.immersive :is(.arch-tab.on,.cp[aria-pressed=true],.ed-toggle button[aria-pressed=true],.corp-lens button[aria-pressed=true],.faq-actions button[aria-pressed=true],#learn-filters [aria-pressed=true],.od-controls button[aria-pressed=true],.im-lab-buttons button[aria-pressed=true]){background:var(--hk-action)!important;color:#fff!important;border-color:var(--hk-action)!important}
+html[data-theme] body.immersive :is(.ed-project-art,.ed-flow a,.ed-flow b,.ed-period,.chip,.tg,.social-banner,.system-diagram>div,.apple-system,.aether-nav a,.faq-item summary,.cs-outcome){background:var(--hk-panel2)!important;border-color:var(--hk-line)!important;color:var(--hk-ink)!important}
+html[data-theme] body.immersive .faq-item[open] summary{color:var(--hk-accent)!important}
+html[data-theme] body.immersive .ed-table td:nth-child(2){color:var(--hk-accent)!important}
+html[data-theme] body.immersive :is(.ed-kpis strong,.impact-heading strong,.od-stat strong){color:var(--hk-accent)!important}
+html[data-theme] body.immersive :is(.ed-track,.bar-track,.od-track){background:var(--nr-track)!important}
+html[data-theme] body.immersive :is(.ed-barline:not(.after) i,.bar-line:not(.after) i,.ed-legend span:first-child i){background:var(--nr-before)!important}
+html[data-theme] body.immersive :is(.ed-barline.after i,.bar-line.after i,.od-track i,.ed-legend span+span i,.ed-mini-grid i){background:var(--nr-after)!important}
+html[data-theme] body.immersive main .arch-stage{background:linear-gradient(145deg,#101a30,#1d2e4c)!important;border-color:#7288a9!important;color:#f4f6fb!important}
+html[data-theme] body.immersive main .arch-toolbar .m{color:#d6e4fb!important}
+html[data-theme] body.immersive main .arch-toolbar .tb{background:#243653!important;color:#f4f6fb!important;border-color:#8293ac!important}
+html[data-theme] body.immersive main .arch-toolbar .tb[aria-pressed=true],html[data-theme] body.immersive main .arch-component[aria-pressed=true]{background:#a51c3b!important;color:#fff!important;border-color:#ff889a!important}
+html[data-theme] body.immersive main .arch-component{background:#203452!important;color:#f4f6fb!important;border-color:#8293ac!important}
+html[data-theme] body.immersive main .arch-component.fault{background:#ffe0e7!important;color:#781d34!important;border-color:#ff889a!important}
+html[data-theme] body.immersive main #arch-svg .arch-node rect{fill:#eaf0f9!important;stroke:#8faad1!important}
+html[data-theme] body.immersive main #arch-svg .arch-node text{fill:#142640!important}
+html[data-theme] body.immersive main #arch-svg .arch-node text.subt{fill:#425570!important}
+html[data-theme] body.immersive main #arch-svg .arch-node:is(.on,:hover) rect{fill:#f9dbe3!important;stroke:#ff889a!important}
+html[data-theme] body.immersive main #arch-svg .arch-node.on .arch-top{fill:#ffe4ea!important}
+html[data-theme] body.immersive main #arch-svg .arch-node.on .arch-side{fill:#a51c3b!important}
+html[data-theme] body.immersive main #arch-svg .arch-wire{stroke:#a9c4ef!important}
+html[data-theme] body.immersive main #arch-svg .arch-pulse{stroke:#f4f6fb!important}
+html[data-theme] body.immersive main #arch-svg .arch-wire.fail{stroke:#ff889a!important}
+html[data-theme] body.immersive main #arch-svg .arch-pulse.fail{stroke:#ffced8!important}
+html[data-theme] body.immersive main #arr path{fill:#a9c4ef!important}
+html[data-theme] body.immersive main #arch-svg .arch-node.fail rect{fill:#ffe0e7!important;stroke:#ff889a!important}
+html[data-theme] body.immersive main #arch-svg .arch-node.fail text{fill:#781d34!important}
+html[data-theme] body.immersive main :is(pre,.cd){background:var(--hk-terminal)!important;color:var(--hk-terminal-ink)!important;border-color:#647895!important}
+html[data-theme] body.immersive main .ed-hero :is(.ed-label,#rl),html[data-theme] body.immersive .cs-detail-hero .cs-hero-stats strong{color:#ffadb9!important}
+html[data-theme] body.immersive ::selection{background:#a51c3b;color:#fff}
+
+/* Final contrast pairs for nested panels and fixed dark architecture surfaces. */
+html[data-theme] body.immersive :is(.nx-visual,.nx-inspector,.ed-card,.corp-section,.ed-table-wrap,.px,.im-case-banner,.iw,.v4-menu-panel,.v4-search,.corp-lens-content,.job,.st,.kpi,.tblw,.q,.hero-card,.note,.stack-card,.arch-card,.sys-card,.resume-card,.faq-card,.life-dream,.cs-panel,.cs-card){background-color:var(--hk-panel)!important}
+html[data-theme] body.immersive main .corp-closing{background:#1c2941!important;color:#f4f6fb!important;border-color:#7288a9!important}
+html[data-theme] body.immersive main .corp-closing :is(h2,h3){color:#f4f6fb!important}
+html[data-theme] body.immersive main .corp-closing p{color:#d6e4fb!important}
+html[data-theme] body.immersive main .corp-closing .corp-overline{color:#ffadb9!important}
+html[data-theme] body.immersive main .corp-closing .ed-ghost{background:#293e5c!important;color:#f4f6fb!important;border-color:#8293ac!important}
+html[data-theme] body.immersive main .arch-stage{background-color:#18253c!important}
+html[data-theme] body.immersive main .arch-stage :is(.v7-legend,.arch-help){color:#d6e4fb!important}
+html[data-theme] body.immersive .cs-view .cs-detail-hero{background-color:#203452!important}
+html[data-theme] body.immersive main .im-actions a.im-primary,html[data-theme] body.immersive main .im-actions a.im-primary:hover,html[data-theme] body.immersive main .corp-closing a.ed-cta,html[data-theme] body.immersive main .corp-closing a.ed-cta:hover{background:var(--hk-action)!important;color:#fff!important}
+html[data-theme] body.immersive main .arch-stage .v7-legend i{border-color:#a9c4ef!important}
+
+/* Solid contrast-safe card surfaces, independent of theme transition timing. */
+html[data-theme] body.immersive #main-content :is(.px,.professional-panel,.cs-panel,.cs-card,.ed-card,.corp-section,.corp-lens-content,.life-dream,.competency-card){background:var(--hk-panel)!important}
+html[data-theme] body.immersive #main-content :is(a.im-primary,a.ed-cta,a.nx-primary){color:#fff!important;background:var(--hk-action)!important}
+html[data-theme] body.immersive #main-content :is(a.im-primary,a.ed-cta,a.nx-primary):hover{color:#fff!important}
