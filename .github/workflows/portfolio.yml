@@ -1,0 +1,37 @@
+name: Deploy portfolio
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'Nexus_Portfolio/site/**'
+      - '.github/workflows/portfolio.yml'
+  workflow_dispatch:
+permissions:
+  id-token: write
+  contents: read
+concurrency:
+  group: portfolio-production
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-region: ap-south-1
+          role-to-assume: ${{ secrets.PORTFOLIO_ROLE }}
+      - name: Publish static files to Docker on EC2
+        run: |
+          aws ssm send-command --document-name PortfolioPublishMain \
+            --instance-ids ${{ secrets.PORTFOLIO_INSTANCE }} --parameters "Revision=$GITHUB_SHA" \
+            --query 'Command.CommandId' --output text
+          for attempt in {1..30}; do
+            if [ "$(curl -fsS --max-time 5 "https://shivarajkonnur.in/release.txt?v=$GITHUB_SHA")" = "$GITHUB_SHA" ]; then
+              curl -fsS --max-time 10 https://shivarajkonnur.in/ -o /dev/null
+              exit 0
+            fi
+            sleep 5
+          done
+          exit 1
