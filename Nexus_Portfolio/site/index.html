@@ -100,6 +100,48 @@
     <link href="/assets/hacker.css" rel="stylesheet" />
     <link rel="stylesheet" href="/assets/sky.css" />
     <link rel="stylesheet" href="/assets/prism.css" />
+    <style>
+      /* Portraits use the existing portfolio palette and preserve their native proportions. */
+      #main-content .portfolio-profile-photo {
+        display: block;
+        width: clamp(104px, 13vw, 150px);
+        height: auto;
+        aspect-ratio: 1;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 2px solid var(--hk-line, #8796b6);
+        box-shadow: 0 10px 32px #0b13253b;
+        margin: 0 0 20px;
+      }
+      #main-content .corp-closing.portfolio-portrait-closing {
+        display: grid;
+        grid-template-columns: minmax(100px, 160px) minmax(0, 1fr);
+        grid-template-areas: "photo copy" "photo actions";
+        align-items: center;
+        gap: 16px 24px;
+      }
+      .portfolio-portrait-closing > div:first-child { grid-area: copy; }
+      .portfolio-portrait-closing > .corp-closing-actions { grid-area: actions; }
+      #main-content .portfolio-office-photo {
+        grid-area: photo;
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 12px;
+        border: 1px solid var(--hk-line, #8796b6);
+      }
+      @media (max-width: 600px) {
+        #main-content .corp-closing.portfolio-portrait-closing {
+          grid-template-columns: minmax(0, 1fr);
+          grid-template-areas: "photo" "copy" "actions";
+          gap: 18px;
+        }
+        #main-content .portfolio-office-photo {
+          width: min(100%, 220px);
+          justify-self: center;
+        }
+      }
+    </style>
   </head>
   <body id="page-start" class="immersive im-home">
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -615,6 +657,7 @@
       <section class="vw" data-p="home" data-v="home">
         <div class="front">
           <div class="copy">
+            <img class="portfolio-profile-photo" src="/shivaraj-profile.png" width="805" height="805" alt="Shivaraj Konnur in professional formal attire" fetchpriority="high" decoding="async" />
             <div class="location">
               <svg
                 width="18"
@@ -2695,12 +2738,13 @@ Ready. No real infrastructure is connected.</pre>
             additional job titles or responsibilities.
           </p>
         </div>
-        <div class="corp-closing nx-reveal">
+        <div class="corp-closing nx-reveal portfolio-portrait-closing">
           <div>
             <span class="corp-overline">PROFESSIONAL CONNECTIONS</span>
             <h2>Let’s discuss your next cloud or platform engineering requirement.</h2>
             <p>Explore documented experience, project work and technical capabilities.</p>
           </div>
+          <img class="portfolio-office-photo" src="/shivaraj-office.webp" width="1229" height="1536" alt="Shivaraj Konnur standing in a modern office" loading="lazy" decoding="async" />
           <div class="corp-closing-actions">
             <a class="ed-cta" data-route="about" href="/about/"
               >Contact Shivaraj
