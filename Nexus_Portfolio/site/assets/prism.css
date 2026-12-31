@@ -483,41 +483,38 @@ html.perf-scrolling :is(.packet,.slab,.pulse,.arch-pulse,.cloud-flow,.im-marquee
    All existing pages, content, light/dark toggle and performance controls are retained. */
 @media screen and (forced-colors: none) {
   html[data-theme=dark] {
-    --hk-bg: #100a1c!important;
-    background: #100a1c!important;
+    --hk-bg: #0d0d14!important;
+    background: #0d0d14!important;
   }
   html[data-theme=light] {
-    --hk-bg: #fff8fc!important;
-    background: #fff8fc!important;
+    --hk-bg: #ffffff!important;
+    background: #ffffff!important;
   }
   html[data-theme=dark] body#page-start.immersive {
-    --hk-bg: #100a1c!important;
-    --hk-bg2: #170e27!important;
-    --hk-panel: #1b142c!important;
-    --hk-panel2: #281d3a!important;
-    --hk-line: #49365b!important;
-    --hk-ink: #fff8ff!important;
-    --hk-muted: #d1c4df!important;
-    --hk-accent: #ffa0d0!important;
-    --hk-accent2: #83e6f5!important;
-    --hk-accent3: #c7b0fc!important;
+    --hk-bg: #0d0d14!important;
+    --hk-bg2: #13131d!important;
+    --hk-panel: #171720!important;
+    --hk-panel2: #22222e!important;
+    --hk-line: #454554!important;
+    --hk-ink: #ffffff!important;
+    --hk-muted: #d4d4df!important;
+    --hk-accent: #ff70b8!important;
+    --hk-accent2: #70ddff!important;
+    --hk-accent3: #bca3ff!important;
     --hk-action: #922c9c!important;
     --hk-action-ink: #fff!important;
     --hk-terminal: #100d1e!important;
     --hk-terminal-ink: #eee6fa!important;
-    --a: #ffb38c;
-    --b: #83e6f5;
-    --c: #c7b0fc;
+    --a: #ffad66;
+    --b: #70ddff;
+    --c: #bca3ff;
     --d: #73efc2;
-    --e: #ffa0d0;
+    --e: #ff70b8;
     --f: #ffe19a;
-    --trace: #83e6f5;
+    --trace: #70ddff;
     --label: #f7efff;
-    --grad: linear-gradient(112deg,#ffdb90 0%,#ffa58c 30%,#ff86c5 62%,#d4a5ff 91%);
-    --aurora-title: linear-gradient(108deg,#fffaff 0%,#f7e8ff 30%,#ffabd5 67%,#c7b0ff 100%);
-    --aurora-wash1: #6f26b739;
-    --aurora-wash2: #ca247b36;
-    --aurora-wash3: #2b6da529;
+    --grad: linear-gradient(112deg,#ffce63 0%,#ff8d68 30%,#ff5dae 62%,#b28aff 91%);
+    --aurora-title: linear-gradient(108deg,#ffffff 0%,#f4eaff 30%,#ff80c3 67%,#bf9cff 100%);
     --aurora-shadow: #08041035;
     --nr-active-bg: #442448;
     --nr-active-ink: #ffe1f3;
@@ -527,13 +524,13 @@ html.perf-scrolling :is(.packet,.slab,.pulse,.arch-pulse,.cloud-flow,.im-marquee
     --nr-after: #ff91c6;
   }
   html[data-theme=light] body#page-start.immersive {
-    --hk-bg: #fff8fc!important;
-    --hk-bg2: #f8effa!important;
+    --hk-bg: #ffffff!important;
+    --hk-bg2: #f6f7f9!important;
     --hk-panel: #fff!important;
-    --hk-panel2: #f6eef9!important;
-    --hk-line: #e1d1e7!important;
-    --hk-ink: #261735!important;
-    --hk-muted: #584862!important;
+    --hk-panel2: #f1f2f6!important;
+    --hk-line: #d9dbe4!important;
+    --hk-ink: #171722!important;
+    --hk-muted: #4b4b5b!important;
     --hk-accent: #a51762!important;
     --hk-accent2: #09698b!important;
     --hk-accent3: #6337ac!important;
@@ -550,10 +547,7 @@ html.perf-scrolling :is(.packet,.slab,.pulse,.arch-pulse,.cloud-flow,.im-marquee
     --trace: #6c42a5;
     --label: #46325c;
     --grad: linear-gradient(112deg,#9c4218 0%,#ac245e 41%,#882ba6 73%,#5933aa 100%);
-    --aurora-title: linear-gradient(108deg,#261735 0%,#66309b 44%,#a51762 75%,#5633a0 100%);
-    --aurora-wash1: #edd3ffac;
-    --aurora-wash2: #fac7dfa8;
-    --aurora-wash3: #c4e7fa80;
+    --aurora-title: linear-gradient(108deg,#171722 0%,#66309b 44%,#a51762 75%,#5633a0 100%);
     --aurora-shadow: #50265312;
     --nr-active-bg: #f6dff0;
     --nr-active-ink: #8c205f;
@@ -566,7 +560,7 @@ html.perf-scrolling :is(.packet,.slab,.pulse,.arch-pulse,.cloud-flow,.im-marquee
     --aurora-ribbon: linear-gradient(118deg,#ffbe7d,#f960a7 45%,#a379f5 80%,#69d9f3);
     --aurora-action: linear-gradient(115deg,#6138c6 0%,#8f2ca9 48%,#b01966 100%);
     --aurora-radius: 22px;
-    --aurora-elevation: 0 9px 22px var(--aurora-shadow);
+    --aurora-elevation: none;
     --route-accent: var(--e);
     --im-bg: var(--hk-bg)!important;
     --im-panel: var(--hk-panel)!important;
@@ -600,11 +594,7 @@ html.perf-scrolling :is(.packet,.slab,.pulse,.arch-pulse,.cloud-flow,.im-marquee
     --cs-soft: var(--hk-panel2);
     --glaze: var(--hk-panel);
     color: var(--hk-ink)!important;
-    background:
-      radial-gradient(ellipse 660px 550px at 95% 150px,var(--aurora-wash2),transparent 78%),
-      radial-gradient(ellipse 790px 620px at 12% 110px,var(--aurora-wash1),transparent 80%),
-      radial-gradient(ellipse 660px 470px at 65% 620px,var(--aurora-wash3),transparent 80%),
-      var(--hk-bg)!important;
+    background: var(--hk-bg)!important;
     background-attachment: scroll!important;
     font-family: Manrope,"Segoe UI",system-ui,sans-serif!important;
   }
@@ -748,19 +738,17 @@ html.perf-scrolling :is(.packet,.slab,.pulse,.arch-pulse,.cloud-flow,.im-marquee
   /* Layered professional cards: distinct accents, crisp text and moderate depth. */
   html[data-theme] body#page-start.immersive main#main-content :is(.px,.cs-panel,.ed-card,.professional-panel,.corp-section,.corp-lens-content,.life-dream,.social-profile,.nx-inspector,.nx-visual,.arch-inspector,.iw,.resume-card,.faq-card) {
     color: var(--hk-ink)!important;
-    background: linear-gradient(145deg,color-mix(in srgb,var(--hk-panel2) 64%,var(--hk-panel)),var(--hk-panel) 73%)!important;
+    background: var(--hk-panel)!important;
     border: 1px solid var(--hk-line)!important;
     border-radius: var(--aurora-radius)!important;
     box-shadow: var(--aurora-elevation)!important;
   }
   html[data-theme] body#page-start.immersive main#main-content :is(.feature,.cs-card,.g3 .px,.competency-card,.ed-card,.ed-kpis article,.od-stat,.learn-card) {
     --aurora-card-tone: var(--tone,var(--route-accent));
-    background:
-      linear-gradient(145deg,color-mix(in srgb,var(--aurora-card-tone) 11%,var(--hk-panel)),var(--hk-panel) 70%) padding-box,
-      linear-gradient(140deg,color-mix(in srgb,var(--aurora-card-tone) 78%,var(--hk-line)),var(--hk-line) 57%,color-mix(in srgb,var(--c) 28%,var(--hk-line))) border-box!important;
+    background: var(--hk-panel)!important;
     color: var(--hk-ink)!important;
-    border: 1px solid transparent!important;
-    border-top: 2px solid transparent!important;
+    border: 1px solid var(--hk-line)!important;
+    border-top: 3px solid var(--aurora-card-tone)!important;
     border-radius: var(--aurora-radius)!important;
     box-shadow: none!important;
   }
@@ -783,7 +771,7 @@ html.perf-scrolling :is(.packet,.slab,.pulse,.arch-pulse,.cloud-flow,.im-marquee
     font-weight: 700!important;
   }
   html[data-theme] body#page-start main#main-content .sequence {
-    background: radial-gradient(ellipse at 30% 0,color-mix(in srgb,var(--tone,var(--c)) 25%,transparent),transparent 80%),var(--hk-panel2)!important;
+    background: var(--hk-panel2)!important;
     border-color: var(--hk-line)!important;
   }
   html[data-theme] body#page-start main#main-content :is(.stp,.vocab-group,.cs-steps li,.ed-flow a,.system-diagram>div,.corp-lens-evidence>div) {
@@ -812,7 +800,7 @@ html.perf-scrolling :is(.packet,.slab,.pulse,.arch-pulse,.cloud-flow,.im-marquee
     color: #fff!important;
     border: 1px solid #be83cd!important;
     border-radius: 12px!important;
-    box-shadow: 0 4px 12px var(--aurora-shadow)!important;
+    box-shadow: none!important;
     text-shadow: none!important;
   }
   html[data-theme] body#page-start.immersive main#main-content :is(.front .actions a:last-child,.btn:not(.f),.ed-ghost,.im-secondary,.nx-secondary,.tb,.cs-home-link) {
@@ -855,14 +843,13 @@ html.perf-scrolling :is(.packet,.slab,.pulse,.arch-pulse,.cloud-flow,.im-marquee
   /* Editorial case-study covers; always dark so architecture imagery remains legible. */
   html[data-theme] body#page-start.immersive main#main-content .cs-view .cs-detail-hero,
   html[data-theme] body#page-start.immersive main#main-content :is(.im-case-banner,.corp-closing) {
-    background:
-      radial-gradient(ellipse at 87% 5%,#77307080,transparent 65%),
-      linear-gradient(135deg,#1e173b,#372047 75%,#2b1832)!important;
-    color: #fff8ff!important;
-    border: 1px solid #956ca9!important;
+    background: #261935!important;
+    color: #ffffff!important;
+    border: 1px solid #80609b!important;
+    border-top: 3px solid #d779ee!important;
     border-radius: 26px!important;
     box-shadow: var(--aurora-elevation)!important;
-    --cs-text: #fff8ff;
+    --cs-text: #ffffff;
     --cs-muted: #e7d6f0;
     --cs-accent: #ffa9d2;
     --cs-border: #956ca9;
@@ -872,23 +859,23 @@ html.perf-scrolling :is(.packet,.slab,.pulse,.arch-pulse,.cloud-flow,.im-marquee
     font-size: clamp(34px,5.15vw,68px)!important;
     line-height: 1.11!important;
     max-width: 22ch;
-    color: #fff8ff!important;
+    color: #ffffff!important;
   }
   html[data-theme] body#page-start main#main-content .cs-view .cs-detail-hero :is(.cs-kicker,.cs-reported strong,.cs-hero-stats strong) {
     color: #ffb4d9!important;
     -webkit-text-fill-color: currentColor!important;
   }
   html[data-theme] body#page-start main#main-content .cs-view .cs-detail-hero :is(.cs-reported,.cs-hero-stats>div) {
-    background: color-mix(in srgb,#a474ce 14%,#2b213f)!important;
+    background: #342644!important;
     border: 1px solid #80619b!important;
     border-radius: 16px!important;
   }
   html[data-theme] body#page-start main#main-content :is(.im-case-banner,.corp-closing) :is(h2,h3,p,.im-kicker,.corp-overline) {
-    color: #fff8ff!important;
+    color: #ffffff!important;
   }
   html[data-theme] body#page-start main#main-content :is(.im-case-banner,.corp-closing) :is(.im-secondary,.ed-ghost) {
     background: #37264b!important;
-    color: #fff8ff!important;
+    color: #ffffff!important;
     border-color: #9575b1!important;
   }
 
@@ -916,7 +903,7 @@ html.perf-scrolling :is(.packet,.slab,.pulse,.arch-pulse,.cloud-flow,.im-marquee
     color: var(--hk-ink)!important;
   }
   html[data-theme] body#page-start main#main-content .nx-domain {
-    background: linear-gradient(130deg,color-mix(in srgb,var(--tone,var(--c)) 12%,var(--hk-panel)),var(--hk-panel))!important;
+    background: var(--hk-panel)!important;
     border: 1px solid color-mix(in srgb,var(--tone,var(--c)) 32%,var(--hk-line))!important;
     border-radius: 14px!important;
   }
@@ -930,7 +917,7 @@ html.perf-scrolling :is(.packet,.slab,.pulse,.arch-pulse,.cloud-flow,.im-marquee
     color: var(--hk-terminal-ink)!important;
   }
   html[data-theme] body#page-start main#main-content .arch-stage {
-    background: radial-gradient(ellipse 75% 75% at 50% 15%,#362953,#19182f 70%,#131123)!important;
+    background: #131422!important;
     border-color: #846ba1!important;
     border-radius: 22px!important;
   }
@@ -970,7 +957,7 @@ html.perf-scrolling :is(.packet,.slab,.pulse,.arch-pulse,.cloud-flow,.im-marquee
     background: linear-gradient(115deg,color-mix(in srgb,var(--a) 23%,var(--hk-panel)),color-mix(in srgb,var(--e) 29%,var(--hk-panel2)))!important;
   }
   html[data-theme] body#page-start #idx-modal {
-    background: color-mix(in srgb,var(--hk-bg) 94%,transparent)!important;
+    background: color-mix(in srgb,var(--hk-bg) 97%,transparent)!important;
     backdrop-filter: none!important;
   }
   html[data-theme] body#page-start #idx-modal :is(.v4-menu-panel,.v4-search) {
@@ -1000,6 +987,18 @@ html.perf-scrolling :is(.packet,.slab,.pulse,.arch-pulse,.cloud-flow,.im-marquee
     color: #fff;
   }
 
+  /* Remove the diffuse SVG glow layers, leaving the original crisp vector art.
+     The filtered uses are purely decorative blurred duplicates of existing shapes. */
+  html[data-theme] body#page-start main#main-content .blueprint svg [fill="url(#mist)"],
+  html[data-theme] body#page-start main#main-content .blueprint svg [filter="url(#bloom)"] {
+    display: none!important;
+  }
+  html[data-theme] body#page-start main#main-content .nx-scene {
+    background: var(--hk-panel2)!important;
+  }
+  html[data-theme] body#page-start main#main-content :is(.im-revealed,.nx-visible) {
+    filter: none!important;
+  }
   /* Subtle hover feedback only on pointer devices. Never animate page backgrounds. */
   @media (hover: hover) and (pointer: fine) {
     html[data-theme] body#page-start main#main-content :is(a.px,.feature,.cs-card,.social-profile,.competency-card):hover {
@@ -1014,10 +1013,7 @@ html.perf-scrolling :is(.packet,.slab,.pulse,.arch-pulse,.cloud-flow,.im-marquee
   }
   @media (max-width: 780px) {
     html[data-theme] body#page-start.immersive {
-      background:
-        radial-gradient(ellipse 100% 430px at 90% 80px,var(--aurora-wash2),transparent 82%),
-        radial-gradient(ellipse 100% 440px at 5% 290px,var(--aurora-wash1),transparent 85%),
-        var(--hk-bg)!important;
+      background: var(--hk-bg)!important;
     }
     html[data-theme] body#page-start main#main-content :is(.im-page-title,.ed-pagehead h1) {
       font-size: clamp(34px,9.4vw,58px)!important;
