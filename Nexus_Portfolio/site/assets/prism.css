@@ -456,3 +456,23 @@ html[data-theme] body#page-start main#main-content .seo-breadcrumb a {
     background: none!important;
   }
 }
+
+
+/* Scroll performance: preserve the design, prioritize viewport movement. */
+html[data-theme] body#page-start #sky {
+  -webkit-backdrop-filter: none!important;
+  backdrop-filter: none!important;
+}
+
+/* Pause only decorative continuous effects; interactive controls remain live. */
+html.perf-scrolling :is(.packet,.slab,.pulse,.arch-pulse,.cloud-flow,.im-marquee-track),
+.perf-offscreen :is(.packet,.slab,.pulse,.arch-pulse,.cloud-flow,.im-marquee-track) {
+  animation-play-state: paused!important;
+}
+
+/* Fixed backgrounds can force mobile browsers to repaint each scroll frame. */
+@media (pointer: coarse), (max-width: 780px) {
+  html[data-theme] body.immersive {
+    background-attachment: scroll!important;
+  }
+}

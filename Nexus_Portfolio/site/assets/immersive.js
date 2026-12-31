@@ -47,14 +47,18 @@
   }
   const hero = $(".im-hero");
   if (hero && !reduced.matches) {
-    let scheduled = false;
+    let scheduled = false, lastParallax = -1;
     addEventListener(
       "scroll",
       () => {
         if (!scheduled) {
           scheduled = true;
           requestAnimationFrame(() => {
-            hero.style.setProperty("--im-parallax", Math.min(90, scrollY * 0.13) + "px");
+            const parallax = Math.max(0, Math.min(90, scrollY * 0.13));
+            if (parallax !== lastParallax) {
+              hero.style.setProperty("--im-parallax", parallax + "px");
+              lastParallax = parallax;
+            }
             scheduled = false;
           });
         }
@@ -217,7 +221,7 @@
       const r = stage.getBoundingClientRect();
       w = Math.max(1, r.width);
       h = Math.max(1, r.height);
-      dpr = Math.min(devicePixelRatio || 1, 1.75);
+      dpr = Math.min(devicePixelRatio || 1, matchMedia("(pointer: coarse)").matches ? 1.5 : 1.75);
       for (const c of [cv, label]) {
         c.width = Math.round(w * dpr);
         c.height = Math.round(h * dpr);
@@ -321,6 +325,11 @@
     function animate(t) {
       raf = 0;
       if (!visible || document.hidden) return;
+      if (root.classList.contains("perf-scrolling") && !drag && !reduced.matches) {
+        last = t;
+        raf = requestAnimationFrame(animate);
+        return;
+      }
       if (t - last > 30) {
         if (!reduced.matches && !drag) yaw += 0.0028;
         draw(t);

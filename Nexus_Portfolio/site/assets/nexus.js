@@ -140,16 +140,19 @@
   }
   const hero = $(".nx-hero");
   if (hero && !reduce.matches) {
-    let queued = false;
-    const visual = $(".nx-visual");
+    let queued = false, lastScrollOffset = -1;
     addEventListener(
       "scroll",
       () => {
         if (!queued) {
           queued = true;
           requestAnimationFrame(() => {
-            if (!paused && scrollY < hero.offsetHeight) {
-              hero.style.setProperty("--nx-scroll", Math.min(28, scrollY * 0.055) + "px");
+            if (!paused) {
+              const offset = Math.max(0, Math.min(28, scrollY * 0.055));
+              if (offset !== lastScrollOffset) {
+                hero.style.setProperty("--nx-scroll", offset + "px");
+                lastScrollOffset = offset;
+              }
             }
             queued = false;
           });
@@ -429,6 +432,12 @@
       function frame(t) {
         raf = 0;
         if (!visible || document.hidden || paused) return;
+        // Scrolling takes priority over automatic 3D rotation, not user drag.
+        if (root.classList.contains("perf-scrolling") && !drag) {
+          last = t;
+          raf = requestAnimationFrame(frame);
+          return;
+        }
         if (t - last >= 30) {
           const dt = Math.min(60, t - (last || t));
           clock += dt;
@@ -452,7 +461,7 @@
         const r = scene.getBoundingClientRect();
         W = Math.max(1, r.width);
         H = Math.max(1, r.height);
-        D = Math.min(devicePixelRatio || 1, 1.75);
+        D = Math.min(devicePixelRatio || 1, matchMedia("(pointer: coarse)").matches ? 1.5 : 1.75);
         canvas.width = Math.round(W * D);
         canvas.height = Math.round(H * D);
         wake();

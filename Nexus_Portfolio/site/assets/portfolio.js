@@ -158,15 +158,33 @@
   }
   clk();
   setInterval(clk, 1000);
-  addEventListener(
-    "scroll",
-    function () {
+  // Keep scroll progress on a compositor-friendly transform, once per frame.
+  var progress = $("#prog");
+  if (progress) {
+    var progressQueued = false, lastProgress = -1;
+    progress.style.width = "100%";
+    progress.style.transformOrigin = "left center";
+    function updateProgress() {
+      progressQueued = false;
       var h = document.documentElement,
-        d = h.scrollHeight - h.clientHeight;
-      $("#prog").style.width = d > 0 ? (h.scrollTop / d) * 100 + "%" : "0%";
-    },
-    { passive: true },
-  );
+        d = h.scrollHeight - h.clientHeight,
+        fraction = d > 0 ? Math.max(0, Math.min(1, h.scrollTop / d)) : 0;
+      if (fraction !== lastProgress) {
+        progress.style.transform = "scaleX(" + fraction + ")";
+        lastProgress = fraction;
+      }
+    }
+    function queueProgress() {
+      if (!progressQueued) {
+        progressQueued = true;
+        requestAnimationFrame(updateProgress);
+      }
+    }
+    updateProgress();
+    addEventListener("scroll", queueProgress, { passive: true });
+    addEventListener("resize", queueProgress, { passive: true });
+    if ("ResizeObserver" in window) new ResizeObserver(queueProgress).observe(document.body);
+  }
 
   /* ===== Counters & 3D Card Tilt ===== */
   var io =
