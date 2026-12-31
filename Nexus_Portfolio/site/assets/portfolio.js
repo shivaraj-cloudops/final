@@ -4,6 +4,20 @@
     },
     RM = matchMedia("(prefers-reduced-motion:reduce)").matches;
 
+  // Keep project menu labels aligned on historical case-study/reference pages.
+  var projectLabels = {
+    "Enterprise DevSecOps and GitOps Infrastructure on AWS EKS": "Enterprise AWS EKS Infrastructure & GitOps Platform",
+    "High-Availability Microservices and Containerized AI Model Pipeline": "Secure CI/CD & High-Availability Microservices Platform"
+  };
+  document.querySelectorAll('a[href="/projects/aws-eks-devsecops-gitops/"], a[href="/projects/ai-inference-pipeline/"]').forEach(function (link) {
+    var walker = document.createTreeWalker(link, NodeFilter.SHOW_TEXT);
+    var node;
+    while ((node = walker.nextNode())) {
+      var oldLabel = node.nodeValue.trim();
+      if (projectLabels[oldLabel]) node.nodeValue = node.nodeValue.replace(oldLabel, projectLabels[oldLabel]);
+    }
+  });
+
   var techLogos = {
       "amazon web services (aws)": "aws",
       aws: "aws",
@@ -86,6 +100,7 @@
       karpenter: "scaling",
       "karpenter autoscaling": "scaling",
       hpa: "scaling",
+      "kubernetes hpa": "scaling",
       "horizontal pod autoscaler": "scaling",
       kubecost: "cost",
       finops: "cost",
@@ -284,7 +299,7 @@
     {
       name: "02. DevSecOps & GitOps",
       summary:
-        "Conceptual view of tools in the Enterprise DevSecOps and GitOps project. The sequence is illustrative, not a production topology.",
+        "Conceptual view of secure CI/CD and GitOps across the two featured résumé projects. The sequence is illustrative, not a production topology.",
       nodes: [
         {
           id: "jk",
@@ -821,6 +836,7 @@
       "RDS",
       "EKS",
       "ECS",
+      "Amazon ECR",
       "Route 53",
       "CloudFront",
       "CloudWatch",
@@ -829,7 +845,7 @@
     "Infrastructure as Code & Configuration Management": [
       "Terraform",
       "AWS CloudFormation",
-      "Open Tofu",
+      "OpenTofu",
       "Ansible",
     ],
     "Containers & Orchestration": [
@@ -840,6 +856,7 @@
       "Helm Charts",
       "Karpenter",
       "NGINX Ingress",
+      "Kubernetes HPA",
     ],
     "CI/CD & GitOps": [
       "Jenkins",
@@ -847,6 +864,8 @@
       "Argo CD",
       "GitHub Actions",
       "AWS CodePipeline",
+      "Git",
+      "GitHub",
       "Maven",
       "npm",
     ],
@@ -1402,3 +1421,4 @@
     vocabFilter();
   }
 })();
+
