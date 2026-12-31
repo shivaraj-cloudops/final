@@ -483,19 +483,20 @@ html.perf-scrolling :is(.packet,.slab,.pulse,.arch-pulse,.cloud-flow,.im-marquee
    All existing pages, content, light/dark toggle and performance controls are retained. */
 @media screen and (forced-colors: none) {
   html[data-theme=dark] {
-    --hk-bg: #0d0d14!important;
-    background: #0d0d14!important;
+    --hk-bg: #141b43!important;
+    background: #141b43!important;
   }
   html[data-theme=light] {
     --hk-bg: #ffffff!important;
     background: #ffffff!important;
   }
   html[data-theme=dark] body#page-start.immersive {
-    --hk-bg: #0d0d14!important;
-    --hk-bg2: #13131d!important;
-    --hk-panel: #171720!important;
-    --hk-panel2: #22222e!important;
-    --hk-line: #454554!important;
+    --hk-bg: #141b43!important;
+    --hk-bg2: #181b47!important;
+    --hk-panel: #181b37!important;
+    --hk-panel2: #252548!important;
+    --hk-line: #545780!important;
+    --aurora-page: linear-gradient(90deg,#10215b 0%,#331277 54%,#64144e 100%);
     --hk-ink: #ffffff!important;
     --hk-muted: #d4d4df!important;
     --hk-accent: #ff70b8!important;
@@ -529,6 +530,7 @@ html.perf-scrolling :is(.packet,.slab,.pulse,.arch-pulse,.cloud-flow,.im-marquee
     --hk-panel: #fff!important;
     --hk-panel2: #f1f2f6!important;
     --hk-line: #d9dbe4!important;
+    --aurora-page: linear-gradient(90deg,#e4edff 0%,#edddff 54%,#ffe3f0 100%);
     --hk-ink: #171722!important;
     --hk-muted: #4b4b5b!important;
     --hk-accent: #a51762!important;
@@ -594,7 +596,9 @@ html.perf-scrolling :is(.packet,.slab,.pulse,.arch-pulse,.cloud-flow,.im-marquee
     --cs-soft: var(--hk-panel2);
     --glaze: var(--hk-panel);
     color: var(--hk-ink)!important;
-    background: var(--hk-bg)!important;
+    /* A single, uniformly sharp color field. Tiled vertically so long pages
+       never need a huge gradient texture or a fixed, blurred background. */
+    background: var(--aurora-page) 0 0/100% 1px repeat-y,var(--hk-bg)!important;
     background-attachment: scroll!important;
     font-family: Manrope,"Segoe UI",system-ui,sans-serif!important;
   }
@@ -1013,7 +1017,8 @@ html.perf-scrolling :is(.packet,.slab,.pulse,.arch-pulse,.cloud-flow,.im-marquee
   }
   @media (max-width: 780px) {
     html[data-theme] body#page-start.immersive {
-      background: var(--hk-bg)!important;
+      background: var(--aurora-page) 0 0/100% 1px repeat-y,var(--hk-bg)!important;
+      background-attachment: scroll!important;
     }
     html[data-theme] body#page-start main#main-content :is(.im-page-title,.ed-pagehead h1) {
       font-size: clamp(34px,9.4vw,58px)!important;
