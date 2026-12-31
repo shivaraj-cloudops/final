@@ -90,6 +90,8 @@
       "github webhooks": "github",
       "github webhook": "github",
       linux: "linux",
+      "linux (amazon linux, ubuntu)": "linux",
+      "linux system administration": "linux",
       linkedin: "linkedin",
       instagram: "instagram",
       vpc: "network",
@@ -895,6 +897,7 @@
       "resource lifecycle rules",
     ],
     "Programming & Scripting": ["Python", "Bash", "YAML"],
+    "Operating Systems": ["Linux (Amazon Linux, Ubuntu)", "Linux System Administration"],
     "AI Developer & Operations Tools": ["Amazon Q Developer", "GitHub Copilot", "K8sGPT"],
   };
   var K = Object.keys(D),
