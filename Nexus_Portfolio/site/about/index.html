@@ -119,6 +119,39 @@
     <link href="/assets/hacker.css" rel="stylesheet" />
     <link rel="stylesheet" href="/assets/sky.css" />
     <link rel="stylesheet" href="/assets/prism.css" />
+    <style>
+      #main-content .about-portrait-hero {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 460px);
+        align-items: center;
+        gap: clamp(24px, 5vw, 72px);
+        margin: 24px 0 42px;
+      }
+      #main-content .about-portrait-bio { max-width: 60ch; }
+      #main-content .about-portrait-bio p {
+        font-size: clamp(16px, 1.6vw, 20px);
+        line-height: 1.7;
+      }
+      #main-content .about-portrait-photo {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 20px;
+        border: 1px solid var(--hk-line, #8796b6);
+        box-shadow: 0 18px 48px #0b132540;
+      }
+      @media (max-width: 800px) {
+        #main-content .about-portrait-hero {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 24px;
+          margin-bottom: 32px;
+        }
+        #main-content .about-portrait-photo {
+          max-width: 460px;
+          justify-self: center;
+        }
+      }
+    </style>
   </head>
   <body id="page-start" class="immersive im-inner">
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -385,8 +418,8 @@
         </nav>
         <div class="m section-kicker">Professional profile</div>
         <h1 class="im-page-title nx-reveal">About &amp; contact</h1>
-        <div class="two" style="margin-top: 1rem">
-          <div>
+        <div class="about-portrait-hero">
+          <div class="about-portrait-bio">
             <p>
               I’m <b>Shivaraj Konnur</b>, a Cloud and DevOps Engineer in Bengaluru with 4 years of
               hands-on experience designing, automating and operating AWS cloud infrastructure and
@@ -400,6 +433,11 @@
               <a href="mailto:shivarajknr1997@gmail.com">shivarajknr1997@gmail.com</a
               ><a href="tel:+919110282184">+91 9110282184</a>
             </div>
+          </div>
+          <img class="about-portrait-photo" src="/about/shivaraj-lobby.webp" width="1229" height="1536" alt="Shivaraj Konnur seated in a modern office lobby" fetchpriority="high" decoding="async" />
+        </div>
+        <div class="two" style="margin-top: 1rem">
+          <div>
             <section aria-label="Social profiles" class="social-preview">
               <h3>Connect with me</h3>
               <div class="social-grid">
