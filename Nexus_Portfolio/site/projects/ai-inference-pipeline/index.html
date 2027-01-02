@@ -134,6 +134,7 @@
     <link href="/assets/hacker.css" rel="stylesheet" />
     <link rel="stylesheet" href="/assets/sky.css" />
     <link rel="stylesheet" href="/assets/prism.css" />
+    <link rel="stylesheet" href="/assets/project-diagrams.css" />
   </head>
   <body id="page-start" class="immersive im-inner">
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -409,6 +410,11 @@
           Secure CI/CD &amp; High-Availability Microservices Platform
         </h1>
         <p class="sub">Secure automated software delivery, autoscaling for containerized AI inference workloads, and operational observability.</p>
+        <a class="diagram-link" href="/assets/secure-cicd.webp" target="_blank" rel="noopener">
+          <img class="project-diagram" src="/assets/secure-cicd.webp" width="1536" height="995"
+              loading="lazy" decoding="async" alt="Jenkins tests and scans Docker images before deployment to multi-AZ EKS, with autoscaling, monitoring and incident alerts." />
+          View full-size architecture diagram ↗
+        </a>
         <div class="stp"><span class="sn">01</span><div><h2>Automated CI/CD</h2><p>Built Jenkins multibranch CI/CD pipelines using GitHub webhooks, Docker and Amazon ECR for automated testing, image builds and application deployment.</p></div></div>
 <div class="stp"><span class="sn">02</span><div><h2>DevSecOps controls</h2><p>Integrated SonarQube code analysis, Trivy image scanning and HashiCorp Vault secrets management to help prevent high-severity vulnerabilities from reaching production.</p></div></div>
 <div class="stp"><span class="sn">03</span><div><h2>Kubernetes autoscaling</h2><p>Configured Kubernetes Horizontal Pod Autoscaler (HPA) for containerized AI inference workloads to handle traffic spikes.</p></div></div>

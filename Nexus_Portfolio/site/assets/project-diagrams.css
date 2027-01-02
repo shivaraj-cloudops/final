@@ -1,0 +1,17 @@
+#main-content .project-diagram {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 1rem 0;
+  border-radius: 10px;
+  outline: 1px solid #77889940;
+}
+
+#main-content .diagram-link {
+  display: block;
+  margin: 1.5rem 0 2rem;
+  cursor: zoom-in;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}

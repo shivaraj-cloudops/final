@@ -135,6 +135,7 @@
     <link href="/assets/hacker.css" rel="stylesheet" />
     <link rel="stylesheet" href="/assets/sky.css" />
     <link rel="stylesheet" href="/assets/prism.css" />
+    <link rel="stylesheet" href="/assets/project-diagrams.css" />
   </head>
   <body id="page-start" class="immersive im-inner">
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -408,6 +409,11 @@
           Enterprise AWS EKS Infrastructure &amp; GitOps Platform
         </h1>
         <p class="sub">Multi-account and multi-stage AWS infrastructure, Kubernetes GitOps releases and compute cost optimization.</p>
+        <a class="diagram-link" href="/assets/eks-gitops.webp" target="_blank" rel="noopener">
+          <img class="project-diagram" src="/assets/eks-gitops.webp" width="1536" height="851"
+              loading="lazy" decoding="async" alt="Terraform and CloudFormation provision three AWS environments. Argo CD deploys to EKS, Karpenter scales nodes and Kubecost tracks spending." />
+          View full-size architecture diagram ↗
+        </a>
         <div class="stp"><span class="sn">01</span><div><h2>Infrastructure as Code</h2><p>Provisioned multi-account and multi-stage AWS environments with modular Terraform and CloudFormation, reducing environment provisioning time by 50%.</p></div></div>
 <div class="stp"><span class="sn">02</span><div><h2>EKS and GitOps</h2><p>Managed EKS clusters and Helm charts; implemented Argo CD GitOps deployment workflows supporting zero-downtime releases across 15+ microservices.</p></div></div>
 <div class="stp"><span class="sn">03</span><div><h2>FinOps and compute optimization</h2><p>Optimized compute usage with Karpenter autoscaling and EC2 Spot Instances; tracked utilization with Kubecost, reducing monthly compute expenditure by 22%.</p></div></div><h2 style="margin-top: 2rem">Technologies used</h2><p><span class="tg">AWS</span> <span class="tg">Terraform</span> <span class="tg">CloudFormation</span> <span class="tg">Amazon EKS</span> <span class="tg">Helm</span> <span class="tg">Argo CD</span> <span class="tg">Karpenter</span> <span class="tg">EC2 Spot Instances</span> <span class="tg">Kubecost</span></p>
